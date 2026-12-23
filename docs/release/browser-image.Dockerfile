@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/playwright:v1.54.1-jammy@sha256:f72b8d294edee6beadacfc1868abf746dbc31316b1927f39f393107053c58bd1
+FROM mcr.microsoft.com/playwright:v1.66.1-jammy@sha256:5998689d6e9096a1dcf8340e960a35fe4369b933bc0746d0e1ec83348e084673
 
 LABEL org.opencontainers.image.title="CCR managed browser preview"
 LABEL org.opencontainers.image.description="Chromium runtime image for Claude Code Router managed computer-use preview"
